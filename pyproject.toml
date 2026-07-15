@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "superweightsearch"
+version = "0.1.0"
+description = "Find, manipulate and (selectively) train LLM Super Weights — reproduction of arXiv:2607.08733 and arXiv:2411.07191, built for Google Colab."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "erikiss" }]
+dependencies = [
+    "torch>=2.1",
+    "transformers>=4.44",
+    "datasets>=2.20",
+    "accelerate>=0.30",
+    "numpy",
+    "matplotlib>=3.7",
+    "tqdm",
+]
+
+[project.optional-dependencies]
+eval = ["lm-eval>=0.4.4"]
+
+[tool.setuptools]
+packages = ["superweights"]

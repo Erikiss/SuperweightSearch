@@ -1,0 +1,7 @@
+# Runtime dependencies (torch is expected to come from the environment, e.g. Colab)
+transformers>=4.44
+datasets>=2.20
+accelerate>=0.30
+numpy
+matplotlib>=3.7
+tqdm
